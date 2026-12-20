@@ -1,0 +1,50 @@
+[
+  {
+    "name": "@radix-ui/react-dialog",
+    "category": "frontend",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/@radix-ui/react-dialog",
+    "usage": "Compose a modal primitive",
+    "install": "npm install @radix-ui/react-dialog"
+  },
+  {
+    "name": "react-hook-form",
+    "category": "frontend",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/react-hook-form",
+    "usage": "Manage field state",
+    "install": "npm install react-hook-form"
+  },
+  {
+    "name": "valibot",
+    "category": "frontend",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/valibot",
+    "usage": "Parse input schemas",
+    "install": "npm install valibot"
+  },
+  {
+    "name": "@tanstack/react-query",
+    "category": "frontend",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/@tanstack/react-query",
+    "usage": "Cache server state",
+    "install": "npm install @tanstack/react-query"
+  },
+  {
+    "name": "zustand",
+    "category": "frontend",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/zustand",
+    "usage": "Track client preferences",
+    "install": "npm install zustand"
+  },
+  {
+    "name": "vitest",
+    "category": "frontend",
+    "registry": "npm",
+    "source": "https://www.npmjs.com/package/vitest",
+    "usage": "Run component logic tests",
+    "install": "npm install vitest"
+  }
+]
